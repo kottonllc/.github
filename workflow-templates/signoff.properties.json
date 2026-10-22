@@ -1,0 +1,6 @@
+{
+  "name": "signoff",
+  "description": "Every commit a pull request brings is signed off by its author, and none is made as an agent. Required by the ruleset on main in every Kotton repository.",
+  "iconName": "signoff",
+  "categories": ["Code quality"]
+}
