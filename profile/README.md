@@ -1,10 +1,30 @@
 # Kotton
 
-Your files, your photos, your messages: kept somewhere that is yours, on every device you own,
-sealed under keys only you hold, and given back to you on any machine from twenty-four words
-and one line. Kotton exists so that the people who generate data are the people who own it.
+**You hold the keys.**
 
-**Pre-alpha.** Nothing here is released yet. Put nothing in it you cannot afford to lose.
+Kotton exists so that the people who make things online are the people who own them. We build the software, and publish the rules, for a digital life that belongs to the person living it: your identity, what you make, and the say over who uses it.
+
+## What we believe
+
+- **Ownership means what it means for a physical thing.** You hold it. You can lend it and take it back. You can take it with you when you leave.
+- **Nobody sits above you.** No host, no app and no company, including this one, can read what's yours, lock you out, or decide for you.
+- **Apps should earn their place.** An app works with what you already have, with your permission. It keeps you by being good, not by holding your things.
+- **Say what's true.** Where something is weaker than it should be, or not built yet, we say so.
+- **Anyone can take part.** The rules are open. Anyone may run a host, build an app, or write their own version of Kotton.
+
+## What we're building
+
+- **[Kotton](https://github.com/kottonllc/kotton)**: an identity and a store that belong to you, and the services that keep them on your devices.
+- **[The protocol](https://github.com/kottonllc/kotton-protocol)**: the rules every piece follows, written so that others can build to them.
+- **Further out:** phones, apps that come to your data, infrastructure a community can own and run, and in time our own operating system and open hardware.
+
+## Where things stand
+
+Pre-release. Nothing here is ready to rely on yet. The design has not had an outside security review, and we'll say so until it has.
+
+## How we work
+
+In the open. Every change is held to one question: does this leave the person owning what's theirs? How decisions are made is written down in the [protocol repository](https://github.com/kottonllc/kotton-protocol).
 
 ## The repositories
 
@@ -15,8 +35,8 @@ by a versioned protocol that anyone may implement. The decision is
 | Repository | What it is |
 |---|---|
 | [`kotton-protocol`](https://github.com/kottonllc/kotton-protocol) | the contract: what crosses between Kotton's processes and what it means; the RFCs; the design pages; the versioning rule. Start here to understand the whole, or to implement any part of it. |
-| [`kotton`](https://github.com/kottonllc/kotton) | the system: the daemons that hold the keys, and what a person installs today |
-| `kotton-dist` | the distribution: which versions go together, the installers, the nine lines a person types; not yet cut |
+| [`kotton`](https://github.com/kottonllc/kotton) | the system: the services that hold the keys, the `kotton` command, and what a host runs; builds from source today |
+| [`kotton-dist`](https://github.com/kottonllc/kotton-dist) | the distribution: which versions go together, the installers, the nine lines a person types; no release cut yet |
 | `kotton-cli`, `kotton-relay`, `kotton-vault` | the CLI, the relay and the vault, each its own archive; not yet cut |
 | `kotton-compositor`, `kotton-desktop`, `kotton-sdk` | the reference compositor, the reference desktop, and the bindings an app is written against; one compositor and one desktop among any that speak the protocol; not yet cut |
 | `kotton-gateway`, `kotton-portal` | the door from the network, and the page a person opens from any browser to reach their things at home; not yet cut |
