@@ -36,7 +36,7 @@ by a versioned protocol that anyone may implement. The decision is
 |---|---|
 | [`kotton-protocol`](https://github.com/kottonllc/kotton-protocol) | the contract: what crosses between Kotton's processes and what it means; the RFCs; the design pages; the versioning rule. Start here to understand the whole, or to implement any part of it. |
 | [`kotton`](https://github.com/kottonllc/kotton) | the system: the services that hold the keys, the `kotton` command, and what a host runs; builds from source today |
-| [`kotton-dist`](https://github.com/kottonllc/kotton-dist) | the distribution: which versions go together, the installers, the nine lines a person types |
+| [`kotton-dist`](https://github.com/kottonllc/kotton-dist) | the distribution: which versions go together, the installers, the nine lines a person types; no release cut yet |
 | `kotton-cli`, `kotton-relay`, `kotton-vault` | the CLI, the relay and the vault, each its own archive; not yet cut |
 | `kotton-compositor`, `kotton-desktop`, `kotton-sdk` | the reference compositor, the reference desktop, and the bindings an app is written against; one compositor and one desktop among any that speak the protocol; not yet cut |
 | `kotton-gateway`, `kotton-portal` | the door from the network, and the page a person opens from any browser to reach their things at home; not yet cut |
