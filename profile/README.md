@@ -37,10 +37,13 @@ by a versioned protocol that anyone may implement. The decision is
 | [`kotton-protocol`](https://github.com/kottonllc/kotton-protocol) | the contract: what crosses between Kotton's processes and what it means; the RFCs; the design pages; the versioning rule. Start here to understand the whole, or to implement any part of it. |
 | [`kotton`](https://github.com/kottonllc/kotton) | the system: the services that hold the keys, the `kotton` command, and what a host runs; builds from source today |
 | [`kotton-dist`](https://github.com/kottonllc/kotton-dist) | the distribution: which versions go together, the installers, the nine lines a person types; no release cut yet |
-| `kotton-cli`, `kotton-relay`, `kotton-vault` | the CLI, the relay and the vault, each its own archive; not yet cut |
+| `kotton-cli`, `kotton-relay` | the CLI and the relay, each its own archive; not yet cut |
+| `kotton-mailbox`, `kotton-storage` | the mailbox, which holds what is sent to a person, sealed, until a device of theirs collects it, and the storage, which keeps drives as sealed packs it cannot open; each its own archive; not yet cut: today one program in `kotton` does both |
 | `kotton-compositor`, `kotton-desktop`, `kotton-sdk` | the reference compositor, the reference desktop, and the bindings an app is written against; one compositor and one desktop among any that speak the protocol; not yet cut |
 | `kotton-gateway`, `kotton-portal` | the door from the network, and the page a person opens from any browser to reach their things at home; not yet cut |
 | `kotton-infer` | inference on your own hardware; not yet cut |
+| `kotton-ahead` | the reference tree: the whole in one tree, read-only, from which a repository is cut |
+| `kotton-kernel` | reserved: the capability kernel, the last implementation of the protocol; empty until the protocol is stable enough that bare metal is a defined task |
 
 The repositories not yet cut are being carved from the reference, one at a time, and this
 table changes in the same pull request as the RFC that changes it.
